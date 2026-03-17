@@ -1,0 +1,26 @@
+[tool.poetry]
+name = "trip-planner-yt"
+version = "0.1.0"
+description = "Simple AI trip planner"
+authors = ["João Moura", "Werner Schmid"]
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.16"
+crewai = "0.1.24"
+unstructured = "==0.10.25"
+pyowm = "3.3.0"
+python-dotenv = "1.0.0"
+openai = "^1.5.0"
+langchain = "0.0.354"
+
+[tool.pyright]
+useLibraryCodeForTypes = true
+exclude = [".cache"]
+
+[tool.ruff]
+select = ['E', 'W', 'F', 'I', 'B', 'C4', 'ARG', 'SIM']
+ignore = ['W291', 'W292', 'W293']
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
